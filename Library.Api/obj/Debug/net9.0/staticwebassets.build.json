@@ -1,0 +1,24 @@
+{
+  "Version": 1,
+  "Hash": "kj5WhpPsNiYYYu0/Sj9wtVdmzH+Q1mQWQPveezBr/rc=",
+  "Source": "Library.Api",
+  "BasePath": "_content/Library.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [
+    {
+      "Identity": "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj",
+      "Version": 2,
+      "Source": "Library.GrpcService",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework"
+    }
+  ],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,419 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/pardeep/RiderProjects/LibrarySystem/Library.Tests/Library.Tests.csproj": {}
+  },
+  "projects": {
+    "/Users/pardeep/RiderProjects/LibrarySystem/Library.Api/Library.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Api/Library.Api.csproj",
+        "projectName": "Library.Api",
+        "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Api/Library.Api.csproj",
+        "packagesPath": "/Users/pardeep/.nuget/packages/",
+        "outputPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pardeep/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj"
+              },
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Google.Protobuf": {
+              "target": "Package",
+              "version": "[3.32.0-rc2, )"
+            },
+            "Grpc.Net.Client": {
+              "target": "Package",
+              "version": "[2.71.0, )"
+            },
+            "Grpc.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.72.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/sdk/9.0.108/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/Library.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/Library.Data.csproj",
+        "projectName": "Library.Data",
+        "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/Library.Data.csproj",
+        "packagesPath": "/Users/pardeep/.nuget/packages/",
+        "outputPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pardeep/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.4.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/sdk/9.0.108/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj",
+        "projectName": "Library.Domain",
+        "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj",
+        "packagesPath": "/Users/pardeep/.nuget/packages/",
+        "outputPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pardeep/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "MongoDB.Bson": {
+              "target": "Package",
+              "version": "[3.4.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/sdk/9.0.108/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj",
+        "projectName": "Library.GrpcService",
+        "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj",
+        "packagesPath": "/Users/pardeep/.nuget/packages/",
+        "outputPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pardeep/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/Library.Data.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/Library.Data.csproj"
+              },
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Google.Protobuf": {
+              "target": "Package",
+              "version": "[3.32.0-rc2, )"
+            },
+            "Grpc.AspNetCore": {
+              "target": "Package",
+              "version": "[2.71.0, )"
+            },
+            "Grpc.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.72.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/sdk/9.0.108/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pardeep/RiderProjects/LibrarySystem/Library.Tests/Library.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Tests/Library.Tests.csproj",
+        "projectName": "Library.Tests",
+        "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Tests/Library.Tests.csproj",
+        "packagesPath": "/Users/pardeep/.nuget/packages/",
+        "outputPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pardeep/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.Api/Library.Api.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Api/Library.Api.csproj"
+              },
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/Library.Data.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Data/Library.Data.csproj"
+              },
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/Library.Domain.csproj"
+              },
+              "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj": {
+                "projectPath": "/Users/pardeep/RiderProjects/LibrarySystem/Library.GrpcService/Library.GrpcService.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.20.72, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/9.0.7/libexec/sdk/9.0.108/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

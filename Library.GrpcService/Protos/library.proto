@@ -1,0 +1,69 @@
+syntax = "proto3";
+
+option csharp_namespace = "Library.GrpcService";
+
+package library;
+
+service LibraryService {
+  rpc GetMostBorrowedBooks (EmptyRequest) returns (BookListResponse);
+  rpc GetBookAvailability (BookRequest) returns (BookAvailabilityResponse);
+  rpc GetTopBorrowers (DateRangeRequest) returns (BorrowerListResponse);
+  rpc GetBorrowedBooksByUser (UserBorrowRequest) returns (BookListResponse);
+  rpc GetRelatedBooks (BookRequest) returns (BookListResponse);
+  rpc EstimateReadingRate (ReadingRateRequest) returns (ReadingRateResponse);
+}
+
+// Requests
+message EmptyRequest {}
+
+message BookRequest {
+  string bookId = 1;
+}
+
+message DateRangeRequest {
+  string startDate = 1;
+  string endDate = 2;
+}
+
+message UserBorrowRequest {
+  string userId = 1;
+  string startDate = 2;
+  string endDate = 3;
+}
+
+message ReadingRateRequest {
+  string bookId = 1;
+  string borrowDate = 2;
+  string returnDate = 3;
+}
+
+// Responses
+message Book {
+  string id = 1;
+  string title = 2;
+  string author = 3;
+  int32 pages = 4;
+}
+
+message Borrower {
+  string id = 1;
+  string fullName = 2;
+  string email = 3;
+}
+
+message BookListResponse {
+  repeated Book books = 1;
+}
+
+message BorrowerListResponse {
+  repeated Borrower borrowers = 1;
+}
+
+message BookAvailabilityResponse {
+  int32 availableCopies = 1;
+  int32 borrowedCopies = 2;
+}
+
+message ReadingRateResponse {
+  double pagesPerDay = 1;
+}

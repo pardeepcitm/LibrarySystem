@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "hOVVZp54B9eAuDUy8zUJtJfQ2gCHV9SSjR7RBvf2sSk=",
+  "Source": "Library.GrpcService",
+  "BasePath": "_content/Library.GrpcService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

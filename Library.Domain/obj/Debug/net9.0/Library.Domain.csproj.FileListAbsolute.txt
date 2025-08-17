@@ -1,0 +1,12 @@
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/bin/Debug/net9.0/Library.Domain.deps.json
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/bin/Debug/net9.0/Library.Domain.dll
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/bin/Debug/net9.0/Library.Domain.pdb
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/Library.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/Library.Domain.AssemblyInfoInputs.cache
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/Library.Domain.AssemblyInfo.cs
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/Library.Domain.csproj.CoreCompileInputs.cache
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/Library.Domain.dll
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/refint/Library.Domain.dll
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/Library.Domain.pdb
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/ref/Library.Domain.dll
+/Users/pardeep/RiderProjects/LibrarySystem/Library.Domain/obj/Debug/net9.0/Library.Domain.csproj.AssemblyReference.cache
